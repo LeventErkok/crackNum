@@ -447,9 +447,13 @@ final class Model: ObservableObject {
 
 extension Format { typealias Id = String }
 
+// Select the property wrapper, not the macOS 27 State macro, whose plugin is
+// absent from some Command Line Tools installations.
+private typealias ViewState<Value> = State<Value>
+
 struct ContentView: View {
     @StateObject private var model = Model()
-    @State private var fontSize: CGFloat = 12
+    @ViewState private var fontSize: CGFloat = 12
 
     var body: some View {
         VStack(spacing: 8) {

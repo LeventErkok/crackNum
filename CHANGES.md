@@ -1,7 +1,18 @@
 * Hackage: <http://hackage.haskell.org/package/crackNum>
 * GitHub:  <http://github.com/LeventErkok/crackNum/>
 
-* Latest Hackage released version: 4.7, 2026-09-04
+* Latest Hackage released version: 4.8, 2026-11-03
+
+### Version 4.8, 2026-11-03
+
+  * Require SBV 14.9 or later, which fixes an extra bit in the displayed layout
+    when encoding a hexadecimal double-precision value. Updated the corresponding
+    golden test to expect the correct 64-bit layout, fixing
+    [#11](https://github.com/LeventErkok/crackNum/issues/11).
+
+  * Fix the macOS GUI build with Command Line Tools using the macOS 27 SDK when
+    the SwiftUI State macro plugin is missing. Explicitly select the existing
+    State property wrapper so no SDK override is needed.
 
 ### Version 4.7, 2026-09-04
 
